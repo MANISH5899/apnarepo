@@ -1,2 +1,2 @@
 # apnarepo
-Author - Manish Chauhan
+Author - Manish (Apnarepo)
